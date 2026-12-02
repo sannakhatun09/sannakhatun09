@@ -1,5 +1,5 @@
 
-# Hi, I am Sanna Khatoon!
+# Hi, I am Sanna Khatun!
 
 ## About Me
 
